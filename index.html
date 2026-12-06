@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vagner Ferreira — Cientista de Dados | Engenheiro de IA</title>
+<meta name="description" content="Portfólio de Vagner Ferreira: Ciência de Dados, LLMs, RAG e Agentes de IA. Python, SQL, Spark, Machine Learning e projetos com testes automatizados.">
+<style>
+  :root{
+    --bg:#0b1020; --panel:#121a33; --panel2:#0f1730; --text:#e8ecf8; --muted:#a7b0c9;
+    --accent:#5eead4; --accent2:#93c5fd; --line:#22305c; --chip:#182449;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#1d2a5e 0,var(--bg) 55%);color:var(--text);line-height:1.6}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 40px}
+  .kicker{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+  h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:.3em 0 .2em}
+  .headline{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--muted);max-width:760px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+  .badge{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.92rem}
+  .badge strong{color:var(--accent)}
+  .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+  .btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-weight:600}
+  .btn.primary{background:var(--accent);color:#06251f;border-color:var(--accent)}
+  section{padding:34px 0}
+  h2{font-size:1.6rem;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 22px;max-width:760px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:16px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:1.08rem}
+  .card p{margin:0 0 12px;color:var(--muted);font-size:.96rem}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.78rem;background:var(--chip);border:1px solid var(--line);padding:2px 9px;border-radius:999px;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+  .chip strong{color:var(--accent)}
+  .server{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:start}
+  .status{display:flex;align-items:center;gap:10px;font-weight:700}
+  .dot{width:11px;height:11px;border-radius:50%;background:#34d399;box-shadow:0 0 0 5px rgba(52,211,153,.15)}
+  ul.clean{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:.94rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Portfólio · Dados &amp; IA</div>
+    <h1>Vagner Ferreira</h1>
+    <p class="headline">Cientista de Dados | Engenheiro de IA — LLMs, RAG e Agentes de IA.<br>
+    Python, SQL e Spark para transformar dados em decisão: análise, Machine Learning, pipelines e sistemas de IA com testes automatizados.</p>
+    <div class="badges">
+      <span class="badge"><strong>91</strong> certificações</span>
+      <span class="badge"><strong>1.420+</strong> testes automatizados no projeto principal</span>
+      <span class="badge">Petrópolis · RJ</span>
+      <span class="badge">Trabalho <strong>100% remoto</strong></span>
+      <span class="badge">Inglês fluente</span>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="https://github.com/Vagnerkrg">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/vagnerferreiradata/">LinkedIn</a>
+      <a class="btn" href="https://x.com/krg_dev">X</a>
+      <a class="btn" href="mailto:vagnerkrg@gmail.com">E-mail</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Projetos em destaque</h2>
+    <p class="sub">Projetos públicos com código, documentação e resultados mensuráveis — do case de risco ao sistema de inteligência de dados com LLM.</p>
+    <div class="grid">
+      <article class="card">
+        <h3><a href="https://github.com/Vagnerkrg/llm-data-intelligence-system">LLM Data Intelligence System</a></h3>
+        <p>Sistema para responder perguntas em linguagem natural sobre dados, sem SQL: RAG, agentes cognitivos, FastAPI e ChromaDB, com segurança, observabilidade, cache/fila e mais de 1.420 testes automatizados.</p>
+        <div class="tags"><span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">Agentes</span><span class="tag">FastAPI</span><span class="tag">Python</span></div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Vagnerkrg/cloudwalk-risk-analyst-case">CloudWalk — Análise de Risco</a></h3>
+        <p>Case de risco/chargeback com 3.199 transações: taxa de chargeback de 12,22%, quatro sinais de risco identificados e recomendações acionáveis para prevenção.</p>
+        <div class="tags"><span class="tag">Análise de dados</span><span class="tag">Risco</span><span class="tag">SQL</span><span class="tag">Pandas</span></div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Vagnerkrg/time-series-intelligence-forecasting">Séries Temporais &amp; Forecasting</a></h3>
+        <p>Previsão com Holt-Winters e Prophet, avaliação por MAE e aplicação interativa em Streamlit para explorar cenários.</p>
+        <div class="tags"><span class="tag">Forecasting</span><span class="tag">Prophet</span><span class="tag">Statsmodels</span><span class="tag">Streamlit</span></div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Vagnerkrg/deep-learning-intelligence-system">Deep Learning Intelligence</a></h3>
+        <p>Estudos e implementações de Deep Learning: redes neurais, CNNs, RNNs e Transformers com PyTorch e TensorFlow/Keras.</p>
+        <div class="tags"><span class="tag">Deep Learning</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span></div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Vagnerkrg/spark-real-estate-ml-pipeline">Spark Real Estate ML Pipeline</a></h3>
+        <p>Pipeline de Machine Learning com Apache Spark para preços de imóveis, com R² acima de 0,77 e engenharia de features em escala.</p>
+        <div class="tags"><span class="tag">Spark</span><span class="tag">PySpark</span><span class="tag">ML Pipeline</span></div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Vagnerkrg/data-science-electric-vehicles-analysis">Veículos Elétricos — Análise</a></h3>
+        <p>Análise exploratória e modelagem sobre dados de veículos elétricos: padrões de adoção, autonomia e segmentação.</p>
+        <div class="tags"><span class="tag">EDA</span><span class="tag">Estatística</span><span class="tag">Visualização</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certificações por área</h2>
+    <p class="sub">Formações concluídas em Ciência de Dados e Engenharia de Agentes de IA, com 91 certificações concentradas nas áreas abaixo.</p>
+    <div class="chips">
+      <span class="chip">Deep Learning <strong>11</strong></span>
+      <span class="chip">Machine Learning <strong>8</strong></span>
+      <span class="chip">Agentes de IA &amp; RAG <strong>8</strong></span>
+      <span class="chip">Big Data &amp; Apache Spark <strong>6</strong></span>
+      <span class="chip">Análise de Dados &amp; Estatística <strong>4</strong></span>
+      <span class="chip">Visualização &amp; BI <strong>4</strong></span>
+      <span class="chip">NLP <strong>4</strong></span>
+      <span class="chip">Séries Temporais <strong>3</strong></span>
+      <span class="chip">Engenharia de Dados &amp; MLOps <strong>7</strong></span>
+      <span class="chip">Bancos de Dados <strong>2</strong></span>
+      <span class="chip">Visão Computacional <strong>2</strong></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Laboratório vivo: servidor Moto G7</h2>
+    <p class="sub">Um celular reaproveitado virou meu servidor pessoal de laboratório — prova prática de infraestrutura leve, automação e monitoramento.</p>
+    <div class="server">
+      <div class="card">
+        <div class="status"><span class="dot"></span>Servidor online</div>
+        <ul class="clean">
+          <li>API FastAPI de laboratório respondendo</li>
+          <li>Instância de teste do LLM Data Intelligence System no ar</li>
+          <li>Watchdog com recuperação automática</li>
+          <li>Monitoramento 24h com alertas de instabilidade</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Por que isso importa</h3>
+        <p>É a bancada onde testo instalação, boot, recuperação e limites reais de hardware antes de empacotar o produto — o mesmo cuidado que aplico nos projetos: medir, testar e automatizar.</p>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Linux</span><span class="tag">Automação</span><span class="tag">Monitoramento</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sobre</h2>
+    <p class="sub">Base forte em Python, SQL, Pandas, NumPy, Scikit-Learn, XGBoost, PySpark, ETL/ELT, Databricks, Azure, AWS Glue/Data Lake e PostgreSQL. Meu foco é Ciência de Dados aplicada: entender o problema, construir o pipeline ou modelo certo e entregar com testes e documentação.</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/vagnerferreiradata/">Conectar no LinkedIn</a>
+      <a class="btn" href="https://github.com/Vagnerkrg">Ver todos os repositórios</a>
+    </div>
+  </section>
+
+  <footer>
+    Vagner Ferreira · Cientista de Dados | Engenheiro de IA · Petrópolis, RJ · Trabalho 100% remoto<br>
+    Página estática publicada via GitHub Pages, com laboratório ao vivo no servidor Moto G7.
+  </footer>
+</div>
+</body>
+</html>
