@@ -71,6 +71,11 @@ h2{font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 8px;letter-spacing:-.01em}
 ul.clean{margin:10px 0 0;padding-left:19px;color:var(--muted)}ul.clean li{margin:6px 0}
 .contact{text-align:center;padding:70px 0 30px}
 .contact .panel{max-width:820px;margin:0 auto}
+.seals{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 18px}
+.seal{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border:1px solid rgba(15,118,110,.4);border-radius:999px;background:rgba(255,255,255,.75);color:#0b5563;font-size:.82rem;font-weight:600;letter-spacing:.02em;box-shadow:0 2px 8px rgba(30,64,175,.06)}
+.seal b{color:#0f766e}
+.seal .ck{color:#0f766e;font-weight:800}
+footer{text-align:center}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;color:var(--muted);font-size:.94rem}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
@@ -232,6 +237,14 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 </main>
 
 <footer><div class="wrap">
+  <div class="seals" aria-label="Selos e tecnologias">
+    <span class="seal"><span class="ck">✓</span> <b>91</b> certificações</span>
+    <span class="seal"><span class="ck">✓</span> <b>1.420+</b> testes automatizados</span>
+    <span class="seal"><span class="ck">✓</span> Open to Work · <b>100% remoto</b></span>
+    <span class="seal">Python</span><span class="seal">SQL</span><span class="seal">PySpark</span>
+    <span class="seal">FastAPI</span><span class="seal">Docker</span><span class="seal">LLMs &amp; RAG</span>
+    <span class="seal">GitHub Pages</span>
+  </div>
   Vagner Ferreira · Cientista de Dados | Engenheiro de IA · Petrópolis, RJ · Trabalho 100% remoto<br>
   Página estática publicada via GitHub Pages, com laboratório ao vivo no servidor Moto G7.
 </div></footer>
