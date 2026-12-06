@@ -46,8 +46,8 @@ section{padding:64px 0 10px}
 h2{font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 8px;letter-spacing:-.01em}
 .sub{color:var(--muted);max-width:780px;margin:0 0 30px;font-size:1.05rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:13px}
-.card{background:linear-gradient(180deg,var(--glass2),rgba(238,246,255,.94));box-shadow:0 7px 20px rgba(30,64,175,.07);border:1px solid var(--line);border-radius:12px;overflow:hidden;backdrop-filter:blur(6px);transition:transform .2s ease,border-color .2s ease}
-.card:hover{transform:translateY(-2px);border-color:rgba(15,118,110,.45)}
+.card{background:linear-gradient(180deg,var(--glass2),rgba(238,246,255,.94));box-shadow:0 7px 20px rgba(30,64,175,.07);border:1px solid var(--line);border-radius:12px;overflow:hidden;backdrop-filter:blur(6px);transition:transform .28s cubic-bezier(.34,1.56,.64,1),box-shadow .28s ease,border-color .28s ease;position:relative}
+.card:hover{transform:translateY(-9px) scale(1.025);box-shadow:0 26px 50px rgba(15,118,110,.28),0 10px 22px rgba(15,23,42,.16);border-color:rgba(15,118,110,.55);z-index:2}
 .card .visual{height:86px;position:relative;overflow:hidden;background:#0d1117}.card .visual img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .card .visual svg{width:100%;height:100%;display:block}
 .card .body{padding:14px 16px 16px}
