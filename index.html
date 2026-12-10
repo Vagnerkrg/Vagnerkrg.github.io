@@ -109,6 +109,10 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 .controls button{background:var(--glass);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.9rem}
 .visits{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.85rem}
 .visits img{height:20px}
+
+[data-theme="dark"] .card,[data-theme="dark"] .stat,[data-theme="dark"] .panel,[data-theme="dark"] section{background:var(--glass)!important;color:var(--text)}
+[data-theme="dark"] p,[data-theme="dark"] li,[data-theme="dark"] span{color:inherit}
+[data-theme="dark"] .sub,[data-theme="dark"] .metric span{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -425,7 +429,10 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   var lang=localStorage.getItem('lang')||'pt';
   function applyLang(l){lang=l;localStorage.setItem('lang',l);root.lang=l==='en'?'en':'pt-BR';document.getElementById('langToggle').textContent=l==='en'?'PT':'EN';
     document.querySelectorAll('[data-en]').forEach(function(el){if(!el.dataset.pt)el.dataset.pt=el.innerHTML;el.innerHTML=l==='en'?el.dataset.en:el.dataset.pt;});}
-  applyLang(lang);
+  
+  var dict={"Ver projetos":"View projects","certificações em dados & IA":"data & AI certifications","testes automatizados no projeto principal":"automated tests in the main project","projetos em destaque públicos":"public featured projects","remoto · Petrópolis, RJ · inglês fluente":"remote · Petrópolis, RJ · fluent English","Vamos conversar?":"Let's talk?","Sobre":"About","Contato":"Contact"};
+  function translateAll(l){document.querySelectorAll('p,span,a,h2,h3,li,button,div').forEach(function(el){if(el.children.length===0){var t=el.textContent.trim();if(l==='en'&&dict[t]){el.dataset.orig=t;el.textContent=dict[t];}else if(l==='pt'&&el.dataset.orig){el.textContent=el.dataset.orig;}}});}
+  var _al=applyLang; applyLang=function(l){_al(l);translateAll(l);}; applyLang(lang);
   document.getElementById('langToggle').onclick=function(){applyLang(lang==='en'?'pt':'en');};
 })();
 </script>
