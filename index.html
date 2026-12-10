@@ -102,18 +102,30 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 .live-legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
 #live-canvas{display:block;width:100%;height:110px}
 .live-chart-empty{color:#a9c2dc;font-size:.9rem;padding:18px 0;text-align:center}
+
+[data-theme="dark"]{--bg:#0b1020;--text:#e8eefc;--muted:#a7b4cf;--accent:#5eead4;--accent2:#7dd3fc;--line:rgba(125,211,252,.25);--glass:rgba(20,28,52,.75);--glass2:rgba(20,28,52,.92)}
+[data-theme="dark"] nav{background:rgba(11,16,32,.8)}
+.controls{display:flex;gap:8px;align-items:center}
+.controls button{background:var(--glass);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.9rem}
+.visits{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.85rem}
+.visits img{height:20px}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#">Vagner <span>Ferreira</span></a>
   <div class="navlinks">
-    <a href="#projetos">Projetos</a><a href="#produto">Produto</a><a href="#certificacoes">Certificações</a><a href="#servidor">Servidor</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    <a href="#projetos" data-en="Projects">Projetos</a><a href="#produto" data-en="Product">Produto</a><a href="#certificacoes" data-en="Certifications">Certificações</a><a href="#servidor" data-en="Server">Servidor</a><a href="#sobre" data-en="About">Sobre</a><a href="#contato" data-en="Contact">Contato</a>
+  </div>
+  <div class="controls">
+    <span class="visits" title="Visitas"><img src="https://hits.sh/vagner.is-a.dev.svg?label=visitas&color=0f766e" alt="Contador de visitas"></span>
+    <button id="langToggle" type="button">EN</button>
+    <button id="themeToggle" type="button" aria-label="Modo escuro">🌙</button>
   </div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="kicker">Portfólio · Dados &amp; Inteligência Artificial</div>
+  <div class="kicker" data-en="Portfolio · Data &amp; Artificial Intelligence">Portfólio · Dados &amp; Inteligência Artificial</div>
   <h1>Vagner Ferreira</h1>
   <p class="headline">Cientista de Dados | Engenheiro de IA — <strong>LLMs, RAG e Agentes de IA</strong>.<br>
   Python, SQL e Spark para transformar dados em decisão: análise, Machine Learning, pipelines e sistemas de IA com testes automatizados.</p>
@@ -133,7 +145,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 
 <main class="wrap">
 <section id="projetos" class="reveal">
-  <h2>Projetos em destaque</h2>
+  <h2 data-en="Featured projects">Projetos em destaque</h2>
   <p class="sub">Código público, documentação e resultados mensuráveis — do case de risco ao sistema de inteligência de dados com LLM.</p>
   <div class="grid">
     <article class="card">
@@ -194,7 +206,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 </section>
 
 <section id="produto" class="reveal">
-  <h2>O produto: LLM Data Intelligence System</h2>
+  <h2 data-en="The product: LLM Data Intelligence System">O produto: LLM Data Intelligence System</h2>
   <p class="sub">Mais do que um repositório, é um produto em construção ativa: um analista de dados em forma de sistema. Você sobe seus arquivos — planilhas e documentos — e faz perguntas em linguagem natural, sem SQL e sem código, recebendo as respostas e os resultados direto na tela.</p>
   <div class="grid">
     <article class="card"><div class="body">
@@ -243,7 +255,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 </section>
 
 <section id="certificacoes" class="reveal">
-  <h2>Certificações por área</h2>
+  <h2 data-en="Certifications by area">Certificações por área</h2>
   <p class="sub">Formações concluídas em Ciência de Dados e Engenharia de Agentes de IA, com 91 certificações concentradas nas áreas abaixo.</p>
   <div class="chips">
     <span class="chip">Deep Learning <strong>11</strong></span>
@@ -262,7 +274,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 </section>
 
 <section id="servidor" class="reveal">
-  <h2>Laboratório vivo: servidor Moto G7</h2>
+  <h2 data-en="Living lab: Moto G7 server">Laboratório vivo: servidor Moto G7</h2>
   <p class="sub">Um celular reaproveitado virou meu servidor pessoal de laboratório — prova prática de infraestrutura leve, automação e monitoramento.</p>
   <div class="server">
     <div class="live-box" id="server-live" data-state="desconhecido" aria-live="polite">
@@ -308,7 +320,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 </section>
 
 <section id="sobre" class="reveal">
-  <h2>Sobre</h2>
+  <h2 data-en="About">Sobre</h2>
   <div class="panel">
     <p style="margin-top:0;color:#243650">Base forte em Python, SQL, Pandas, NumPy, Scikit-Learn, XGBoost, PySpark, ETL/ELT, Databricks, Azure, AWS Glue/Data Lake e PostgreSQL.</p>
     <p style="color:var(--muted);margin-bottom:0">Meu foco é Ciência de Dados aplicada: entender o problema, construir o pipeline ou modelo certo e entregar com testes e documentação. Aberto a vagas 100% remotas de Analista de Dados, Cientista de Dados, Engenheiro de Dados e Engenheiro de IA.</p>
@@ -402,6 +414,20 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   });
 })();
 
+</script>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function applyTheme(t){root.setAttribute('data-theme',t);localStorage.setItem('theme',t);document.getElementById('themeToggle').textContent=t==='dark'?'☀️':'🌙';}
+  applyTheme(localStorage.getItem('theme')||'light');
+  document.getElementById('themeToggle').onclick=function(){applyTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');};
+  var lang=localStorage.getItem('lang')||'pt';
+  function applyLang(l){lang=l;localStorage.setItem('lang',l);root.lang=l==='en'?'en':'pt-BR';document.getElementById('langToggle').textContent=l==='en'?'PT':'EN';
+    document.querySelectorAll('[data-en]').forEach(function(el){if(!el.dataset.pt)el.dataset.pt=el.innerHTML;el.innerHTML=l==='en'?el.dataset.en:el.dataset.pt;});}
+  applyLang(lang);
+  document.getElementById('langToggle').onclick=function(){applyLang(lang==='en'?'pt':'en');};
+})();
 </script>
 </body>
 </html>
