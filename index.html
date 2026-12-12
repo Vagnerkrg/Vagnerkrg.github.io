@@ -108,7 +108,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 .controls{display:flex;gap:8px;align-items:center}
 .controls button{background:var(--glass);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.9rem}
 .visits{display:flex;align-items:center;gap:6px;color:var(--text);font-size:.85rem;font-weight:700;flex:none;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
-.visits img{height:20px;width:auto;display:block}
+.visits .count{background:#0f766e;color:#fff;border-radius:999px;padding:1px 8px;font-variant-numeric:tabular-nums;min-width:28px;text-align:center}
 
 /* ===== dark mode (complete override) ===== */
 html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a7b4cf;--accent:#5eead4;--accent2:#7dd3fc;--line:rgba(125,211,252,.28);--glass:rgba(20,28,52,.78);--glass2:rgba(23,32,58,.95)}
@@ -142,7 +142,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
     <a href="#projetos" data-en="Projects">Projetos</a><a href="#produto" data-en="Product">Produto</a><a href="#certificacoes" data-en="Certifications">Certificações</a><a href="#servidor" data-en="Server">Servidor</a><a href="#sobre" data-en="About">Sobre</a><a href="#contato" data-en="Contact">Contato</a>
   </div>
   <div class="controls">
-    <span class="visits" title="Visitas"><span data-en="Visits">Visitas</span><img src="https://hits.sh/vagner.is-a.dev.svg?label=visitas&color=0f766e" alt="Contador de visitas" width="92" height="20"></span>
+    <span class="visits" title="Visitas"><span data-en="Visits">Visitas</span><span class="count" id="visitCount" aria-live="polite">…</span></span>
     <button id="langToggle" type="button">EN</button>
     <button id="themeToggle" type="button" aria-label="Modo escuro">🌙</button>
   </div>
@@ -472,6 +472,18 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 window.__translateAll=translateAll;
   var _al=applyLang; applyLang=function(l){_al(l);translateAll(l);}; applyLang(lang);
   document.getElementById('langToggle').onclick=function(){applyLang(lang==='en'?'pt':'en');};
+  // Contador de visitas em texto (API com CORS; badge em imagem era bloqueado).
+  // Base 41 = total do contador anterior (hits.sh) na migração em 2026-12-12.
+  (function(){
+    var el=document.getElementById('visitCount'); if(!el)return;
+    var counted=false; try{counted=sessionStorage.getItem('visit-counted')==='1';}catch(e){}
+    var url='https://abacus.jasoncameron.dev/'+(counted?'info':'hit')+'/vagner.is-a.dev/visits-total';
+    fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+      if(typeof d.value!=='number')throw 0;
+      try{sessionStorage.setItem('visit-counted','1');}catch(e){}
+      el.textContent=(41+d.value).toLocaleString(lang==='en'?'en-US':'pt-BR');
+    }).catch(function(){el.textContent='41+';});
+  })();
 })();
 </script>
 </body>
