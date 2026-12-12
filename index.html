@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vagner Ferreira — Cientista de Dados | Engenheiro de IA</title>
 <meta name="description" content="Portfólio de Vagner Ferreira: Ciência de Dados, LLMs, RAG e Agentes de IA. Python, SQL, Spark, Machine Learning, 91 certificações e projetos com 1.842 testes automatizados.">
-<meta name="theme-color" content="#f5f8ff">
+<meta name="theme-color" content="#0b1020">
 <link rel="canonical" href="https://vagnerkrg.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%235eead4' text-anchor='middle'%3EVF%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -107,8 +107,8 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 46px;colo
 
 .controls{display:flex;gap:8px;align-items:center}
 .controls button{background:var(--glass);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.9rem}
-.visits{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.85rem}
-.visits img{height:20px}
+.visits{display:flex;align-items:center;gap:6px;color:var(--text);font-size:.85rem;font-weight:700;flex:none;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.visits img{height:20px;width:auto;display:block}
 
 /* ===== dark mode (complete override) ===== */
 html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a7b4cf;--accent:#5eead4;--accent2:#7dd3fc;--line:rgba(125,211,252,.28);--glass:rgba(20,28,52,.78);--glass2:rgba(23,32,58,.95)}
@@ -142,7 +142,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
     <a href="#projetos" data-en="Projects">Projetos</a><a href="#produto" data-en="Product">Produto</a><a href="#certificacoes" data-en="Certifications">Certificações</a><a href="#servidor" data-en="Server">Servidor</a><a href="#sobre" data-en="About">Sobre</a><a href="#contato" data-en="Contact">Contato</a>
   </div>
   <div class="controls">
-    <span class="visits" title="Visitas"><img src="https://hits.sh/vagner.is-a.dev.svg?label=visitas&color=0f766e" alt="Contador de visitas"></span>
+    <span class="visits" title="Visitas"><span data-en="Visits">Visitas</span><img src="https://hits.sh/vagner.is-a.dev.svg?label=visitas&color=0f766e" alt="Contador de visitas" width="92" height="20"></span>
     <button id="langToggle" type="button">EN</button>
     <button id="themeToggle" type="button" aria-label="Modo escuro">🌙</button>
   </div>
@@ -444,7 +444,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 (function(){
   var root=document.documentElement;
   function applyTheme(t){root.setAttribute('data-theme',t);localStorage.setItem('theme',t);document.getElementById('themeToggle').textContent=t==='dark'?'☀️':'🌙';}
-  applyTheme(localStorage.getItem('theme')||'light');
+  applyTheme(localStorage.getItem('theme')||'dark');
   document.getElementById('themeToggle').onclick=function(){applyTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');};
   var lang=localStorage.getItem('lang')||'pt';
   function applyLang(l){lang=l;localStorage.setItem('lang',l);root.lang=l==='en'?'en':'pt-BR';document.getElementById('langToggle').textContent=l==='en'?'PT':'EN';
