@@ -540,22 +540,44 @@ window.__translateAll=translateAll;
 <script>
 (function(){
   var STR={
-    pt:{q:"Quais produtos mais venderam no último trimestre?",
-        a:"O Produto A liderou as vendas do trimestre, seguido de B e C. (valores de exemplo)",
-        bars:[["Produto A",92,"92"],["Produto B",64,"64"],["Produto C",41,"41"]]},
-    en:{q:"Which products sold the most last quarter?",
-        a:"Product A led sales this quarter, followed by B and C. (sample values)",
-        bars:[["Product A",92,"92"],["Product B",64,"64"],["Product C",41,"41"]]}
+    pt:[
+      {q:"Quais produtos mais venderam no último trimestre?",
+       a:"O Produto A liderou as vendas do trimestre, seguido de B e C. (valores de exemplo)",
+       bars:[["Produto A",92,"92"],["Produto B",64,"64"],["Produto C",41,"41"]]},
+      {q:"Quais sinais indicam maior risco de chargeback?",
+       a:"Transações noturnas e de alto valor concentram o risco — vale revisar essas primeiro. (valores de exemplo)",
+       bars:[["Noturno",78,"78"],["Alto valor",66,"66"],["Muitas tentativas",54,"54"]]},
+      {q:"Quais clientes têm maior risco de cancelar?",
+       a:"O segmento sem uso há 30 dias lidera o risco de cancelamento. (valores de exemplo)",
+       bars:[["Sem uso 30d",81,"81"],["Plano básico",57,"57"],["Novo cliente",33,"33"]]},
+      {q:"Qual a previsão de vendas para os próximos meses?",
+       a:"A tendência é de crescimento, com pico no terceiro mês. (valores de exemplo)",
+       bars:[["Mês 1",58,"58"],["Mês 2",71,"71"],["Mês 3",86,"86"]]}
+    ],
+    en:[
+      {q:"Which products sold the most last quarter?",
+       a:"Product A led sales this quarter, followed by B and C. (sample values)",
+       bars:[["Product A",92,"92"],["Product B",64,"64"],["Product C",41,"41"]]},
+      {q:"Which signals indicate higher chargeback risk?",
+       a:"Night-time, high-value transactions concentrate the risk — review those first. (sample values)",
+       bars:[["Night-time",78,"78"],["High value",66,"66"],["Many attempts",54,"54"]]},
+      {q:"Which customers are most likely to churn?",
+       a:"The segment inactive for 30 days leads churn risk. (sample values)",
+       bars:[["Inactive 30d",81,"81"],["Basic plan",57,"57"],["New customer",33,"33"]]},
+      {q:"What is the sales forecast for the next months?",
+       a:"The trend points up, peaking in the third month. (sample values)",
+       bars:[["Month 1",58,"58"],["Month 2",71,"71"],["Month 3",86,"86"]]}
+    ]
   };
   var qEl=document.getElementById('demoQuestion'),aEl=document.getElementById('demoAnswer'),
       tEl=document.getElementById('demoAnswerText'),bEl=document.getElementById('demoBars'),
-      timer=null,inView=true;
+      timer=null,inView=true,idx=0;
   if(!qEl||!aEl)return;
   var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function lang(){return document.documentElement.lang==='en'?'en':'pt';}
   function run(){
     if(!inView&&!reduced)return;
-    var d=STR[lang()];clearTimeout(timer);
+    var d=STR[lang()][idx%STR[lang()].length];clearTimeout(timer);
     aEl.classList.remove('show');bEl.innerHTML='';tEl.textContent='';
     function showAnswer(){
       tEl.textContent=d.a;
@@ -567,7 +589,7 @@ window.__translateAll=translateAll;
         requestAnimationFrame(function(){requestAnimationFrame(function(){row.querySelector('.fill').style.width=b[1]+'%';});});
       });
       aEl.classList.add('show');
-      if(!reduced)timer=setTimeout(run,5000);
+      if(!reduced)timer=setTimeout(function(){idx=(idx+1)%STR[lang()].length;run();},5000);
     }
     if(reduced){qEl.textContent=d.q;showAnswer();return;}
     qEl.textContent='';var i=0;
