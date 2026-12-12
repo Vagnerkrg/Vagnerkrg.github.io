@@ -152,6 +152,14 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   .demo-bar .fill{height:100%;width:0;border-radius:7px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.1s ease}
   .demo-replay{cursor:pointer}
   @media (prefers-reduced-motion:reduce){.demo-q .caret{animation:none}.demo-a,.demo-bar .fill{transition:none}}
+
+  .social-top{display:flex;gap:8px;align-items:center}
+  .social-top a{color:var(--muted);text-decoration:none;font-size:.85rem;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:5px 10px;background:var(--glass)}
+  .social-top a:hover{color:var(--accent)}
+  .remote-badge{display:inline-block;margin:10px 0 2px;padding:6px 14px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);background:var(--glass);font-weight:800;font-size:.9rem}
+  .beta-cta{margin:22px 0 0;padding:20px;border:1px solid var(--accent);border-radius:18px;background:var(--glass);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .beta-cta p{margin:0;max-width:640px}
+  @media (max-width:760px){.social-top{display:none}}
 </style>
 </head>
 <body>
@@ -159,6 +167,11 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   <a class="logo" href="#">Vagner <span>Ferreira</span></a>
   <div class="navlinks">
     <a href="#projetos" data-en="Projects">Projetos</a><a href="#produto" data-en="Product">Produto</a><a href="#certificacoes" data-en="Certifications">Certificações</a><a href="#servidor" data-en="Server">Servidor</a><a href="#sobre" data-en="About">Sobre</a><a href="#contato" data-en="Contact">Contato</a>
+  </div>
+  <div class="social-top">
+    <a href="https://github.com/Vagnerkrg" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/vagnerferreiradata/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://x.com/krg_dev" target="_blank" rel="noopener">X</a>
   </div>
   <div class="controls">
     <button id="langToggle" type="button">EN</button>
@@ -177,6 +190,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   </div></div>
   <p class="headline">Cientista de Dados | Engenheiro de IA — <strong>LLMs, RAG e Agentes de IA</strong>.<br>
   Python, SQL e Spark para transformar dados em decisão: análise, Machine Learning, pipelines e sistemas de IA com testes automatizados.</p>
+  <div><span class="remote-badge" data-en="🌐 100% remote">🌐 100% remoto</span></div>
   <div class="cta">
     <a class="btn primary" href="curriculo.html" data-en="⬇ Download résumé (PDF)">⬇ Baixar currículo (PDF)</a>
     <a class="btn" href="#projetos">Ver projetos</a>
@@ -186,8 +200,8 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   </div>
   <div class="stats">
     <div class="stat"><b>91</b><span>certificações em dados &amp; IA</span></div>
-    <div class="stat"><b>1.842</b><span>testes automatizados no projeto principal</span></div>
-    <div class="stat"><b>6</b><span>projetos em destaque públicos</span></div>
+    <div class="stat"><b>1.842</b><span data-en="verified automated tests">testes automatizados verificados</span></div>
+    <div class="stat"><b>6</b><span data-en="pinned projects on GitHub">projetos fixados no GitHub</span></div>
     <div class="stat"><b>100%</b><span>remoto · Petrópolis, RJ · inglês fluente</span></div>
   </div>
 </div></header>
@@ -310,7 +324,10 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
       <div class="tags" style="margin-top:14px"><span class="tag">Lista de espera</span><span class="tag">Sem compromisso</span></div>
     </div></article>
   </div>
-  <p class="sub" style="margin:22px 0 0">Quer ser um dos primeiros a testar? <strong>Cadastre-se no card “Teste o beta” logo acima</strong> e garanta seu lugar para experimentar o produto antes do lançamento, sem compromisso — avisaremos por e-mail quando abrir. Esta seção é atualizada a cada avanço do produto. Prefere acompanhar de outro jeito? <a href="https://www.linkedin.com/in/vagnerferreiradata/">Fale comigo no LinkedIn</a> ou veja o <a href="https://github.com/Vagnerkrg/llm-data-intelligence-system">repositório do projeto</a>.</p>
+  <div class="beta-cta">
+    <p data-en="<strong>Want to be among the first to test it?</strong> Join the waitlist and try the product before launch — no commitment, we will email you when the beta opens."><strong>Quer ser um dos primeiros a testar?</strong> Entre na lista de espera e experimente o produto antes do lançamento — sem compromisso, avisaremos por e-mail quando o beta abrir.</p>
+    <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe1xi9rwwbc8oP2RDmKRdxdynH6rA9G-U3szjLGhUnxvilvig/viewform" target="_blank" rel="noopener" data-en="🚀 Join the beta waitlist">🚀 Entrar na lista do beta</a>
+  </div>
 </section>
 
 <section id="certificacoes" class="reveal">
