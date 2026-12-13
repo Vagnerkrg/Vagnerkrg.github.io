@@ -152,6 +152,62 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   .demo-bar .fill{height:100%;width:0;border-radius:7px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.1s ease}
   @media (prefers-reduced-motion:reduce){.demo-q .caret{animation:none}.demo-a,.demo-bar .fill{transition:none}}
 
+
+  /* Vitrine do produto: telas reais do Pergunta aí em loop — 2026-12-13 */
+  .pa-stage{position:relative;margin-top:6px;border-radius:16px;background:radial-gradient(120% 90% at 50% 0%,#122544 0%,#0b1220 60%);border:1px solid #263354;padding:26px 16px 18px;overflow:hidden;color:#e8eefc}
+  .pa-slide{display:none;flex-direction:column;align-items:center;gap:14px}
+  .pa-slide.on{display:flex;animation:paIn .6s ease}
+  @keyframes paIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .pa-cap{color:#aebdd9;font-size:.92rem;text-align:center;margin:0}
+  .pa-cap b{color:#e8eefc}
+  .pa-dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+  .pa-dots button{width:9px;height:9px;border-radius:50%;border:0;background:#2a3d66;cursor:pointer;padding:0}
+  .pa-dots button.on{background:linear-gradient(92deg,#2dd4bf,#38bdf8);width:26px;border-radius:99px}
+  .pa-phone{width:min(300px,86vw);border-radius:38px;border:1px solid #263354;background:#0b1220;padding:10px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+  .pa-screen{border-radius:29px;background:radial-gradient(120% 70% at 50% 0%,#122544 0%,#0b1220 55%);padding:24px 18px;min-height:480px;display:flex;flex-direction:column}
+  .pa-desk{width:min(720px,94vw);border-radius:16px;border:1px solid #263354;background:#0b1220;box-shadow:0 24px 60px rgba(0,0,0,.55);overflow:hidden;text-align:left}
+  .pa-bar{display:flex;gap:7px;align-items:center;background:#0e1628;padding:10px 14px;border-bottom:1px solid #1c2a47}
+  .pa-dot{width:11px;height:11px;border-radius:50%}
+  .pa-url{margin-left:10px;background:#131f38;color:#93a4c4;border-radius:8px;padding:4px 12px;font-size:.78rem}
+  .pa-dbody{background:radial-gradient(90% 90% at 20% 0%,#122544 0%,#0b1220 60%);padding:26px;min-height:380px}
+  .pa-logo{font-size:26px;font-weight:800;letter-spacing:-.02em}
+  .pa-logo .q{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#2dd4bf,#38bdf8);color:#06202b;margin-right:9px;vertical-align:-5px}
+  .pa-grad{background:linear-gradient(92deg,#2dd4bf,#38bdf8 55%,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .pa-slogan{color:#93a4c4;margin-top:7px;font-size:.9rem}
+  .pa-stage label{font-size:.8rem;color:#aebdd9;display:block;margin:16px 0 6px;text-align:left}
+  .pa-stage input{width:100%;box-sizing:border-box;background:#101b31;border:1px solid #24365c;border-radius:11px;color:#e8eefc;padding:11px 13px;font-size:.92rem}
+  .pa-btn{width:100%;margin-top:18px;border:0;border-radius:11px;padding:12px;font-size:.95rem;font-weight:700;color:#04222b;background:linear-gradient(92deg,#2dd4bf,#38bdf8)}
+  .pa-btn.ghost{background:transparent;color:#c7d5f2;border:1px solid #2a3d66;font-weight:600}
+  .pa-center{text-align:center}.pa-muted{color:#7e90b5;font-size:.8rem}.pa-spacer{flex:1}
+  .pa-card{background:#101b31;border:1px solid #1f3053;border-radius:15px;padding:14px;margin-top:12px;text-align:left}
+  .pa-card h4{margin:0 0 5px;font-size:.92rem;color:#e8eefc}.pa-card p{color:#93a4c4;font-size:.84rem;line-height:1.5;margin:0}
+  .pa-ask{display:flex;gap:9px;background:#101b31;border:1px solid #2a3d66;border-radius:15px;padding:7px 7px 7px 14px;align-items:center;text-align:left}
+  .pa-ask span{flex:1;color:#aebdd9;font-size:.9rem}
+  .pa-ask button{border:0;border-radius:10px;padding:10px 14px;font-weight:700;color:#04222b;background:linear-gradient(92deg,#2dd4bf,#38bdf8)}
+  .pa-chip{display:inline-block;background:#13223f;border:1px solid #24365c;color:#c7d5f2;border-radius:999px;padding:6px 11px;font-size:.8rem;margin:6px 5px 0 0}
+  .pa-badge{display:inline-block;background:rgba(45,212,191,.14);color:#2dd4bf;border:1px solid rgba(45,212,191,.4);border-radius:999px;padding:2px 9px;font-size:.72rem;font-weight:700}
+  .pa-meter{height:8px;background:#1a2947;border-radius:99px;overflow:hidden;margin-top:8px}
+  .pa-meter i{display:block;height:100%;background:linear-gradient(90deg,#2dd4bf,#38bdf8)}
+  .pa-bars{display:flex;align-items:flex-end;gap:11px;height:96px;margin-top:12px}
+  .pa-bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;color:#7e90b5;font-size:.7rem}
+  .pa-bars i{width:100%;border-radius:7px 7px 3px 3px;background:linear-gradient(180deg,#38bdf8,#2563eb)}
+  .pa-src{border-left:3px solid #2dd4bf;background:#0e1930;border-radius:0 10px 10px 0;padding:9px 11px;margin-top:10px;font-size:.8rem;color:#aebdd9}
+  .pa-src b{color:#e8eefc}
+  .pa-flex{display:flex}.pa-grow{flex:1;padding:22px 24px;min-width:0}
+  .pa-side{width:185px;flex:0 0 auto;border-right:1px solid #1c2a47;padding:20px 14px;background:#0c1526}
+  .pa-nav a{display:block;color:#aebdd9;text-decoration:none;padding:9px 11px;border-radius:10px;font-size:.88rem;margin-top:4px}
+  .pa-nav a.on{background:#14264a;color:#fff}
+  .pa-stage table{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:8px;color:#e8eefc}
+  .pa-stage td,.pa-stage th{padding:9px 7px;border-bottom:1px solid #1c2a47;text-align:left}
+  .pa-stage th{color:#7e90b5;font-weight:600}
+  .pa-plan{border:1px solid #24365c;border-radius:15px;padding:17px;background:#101b31;flex:1;min-width:150px}
+  .pa-plan.hot{border-color:#2dd4bf;background:linear-gradient(180deg,rgba(45,212,191,.1),#101b31)}
+  .pa-price{font-size:25px;font-weight:800;margin:7px 0;color:#e8eefc}
+  .pa-drop{border:1.5px dashed #2a3d66;border-radius:15px;padding:28px;text-align:center;color:#93a4c4;background:#0e1930}
+  .pa-hello{font-size:21px;font-weight:800;letter-spacing:-.01em;margin:0;color:#e8eefc}
+  @media (max-width:640px){.pa-side{display:none}.pa-dbody{padding:18px}.pa-grow{padding:18px}}
+  @media (prefers-reduced-motion:reduce){.pa-slide.on{animation:none}}
+
   .social-top{display:flex;gap:8px;align-items:center}
   .social-top a{color:var(--muted);text-decoration:none;font-size:.85rem;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:5px 10px;background:var(--glass)}
   .social-top a:hover{color:var(--accent)}
@@ -298,11 +354,96 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   <p class="sub">Um analista de dados em forma de sistema: você sobe seus arquivos — planilhas e documentos — e faz perguntas em linguagem natural, sem SQL e sem código, recebendo respostas com fontes direto na tela. A fase SaaS está completa e o produto já é testável; o beta está em preparação.</p>
   <div class="demo" id="demoProduto">
     <div class="demo-head"><h3 data-en="See how it works">Veja como funciona</h3></div>
-    <p class="demo-note" data-en="Illustrative demo with sample data — not a real customer result.">Demonstração ilustrativa com dados de exemplo — não é resultado de um cliente real.</p>
-    <div class="demo-q"><strong data-en="You ask:">Você pergunta:</strong> <span id="demoQuestion"></span><span class="caret"></span></div>
-    <div class="demo-a" id="demoAnswer">
-      <p style="margin:0"><strong data-en="Pergunta aí answers:">O Pergunta aí responde:</strong> <span id="demoAnswerText"></span></p>
-      <div class="demo-bars" id="demoBars"></div>
+    <p class="demo-note" data-en="The real Pergunta aí screens, in a loop — sample data, not a real customer result.">As telas reais do Pergunta aí, em loop — dados de exemplo, não é resultado de um cliente real.</p>
+    <div class="pa-stage" id="paStage">
+      <div class="pa-slide on">
+        <div class="pa-phone"><div class="pa-screen">
+          <div style="margin-top:44px" class="pa-center"><div class="pa-logo"><span class="q">?</span>Pergunta <span class="pa-grad">aí</span></div>
+          <p class="pa-slogan" data-en="The intelligence of your data in your hands">Inteligência dos seus dados nas suas mãos</p></div>
+          <label data-en="Email">E-mail</label><input value="voce@empresa.com.br" readonly tabindex="-1">
+          <label data-en="Password">Senha</label><input type="password" value="••••••••••" readonly tabindex="-1">
+          <button class="pa-btn" type="button" data-en="Sign in">Entrar</button>
+          <p class="pa-center" style="margin-top:14px;color:#38bdf8;font-size:.85rem" data-en="Forgot my password">Esqueci minha senha</p>
+          <div class="pa-spacer"></div>
+          <button class="pa-btn ghost" type="button" data-en="Create free account">Criar conta grátis</button>
+          <p class="pa-muted pa-center" style="margin-top:12px" data-en="Try the beta with no card">Teste o beta sem cartão</p>
+        </div></div>
+        <p class="pa-cap"><b data-en="App (phone) — sign in">App (celular) — login</b><br><span data-en="Your account, ready in seconds.">Sua conta, pronta em segundos.</span></p>
+      </div>
+      <div class="pa-slide">
+        <div class="pa-phone"><div class="pa-screen">
+          <p class="pa-muted" data-en="Hello 👋">Olá 👋</p><p class="pa-hello" data-en="What do you want to know today?">O que você quer saber hoje?</p>
+          <div class="pa-ask" style="margin-top:18px"><span data-en="Ask about your data…">Pergunte sobre seus dados…</span><button type="button">➤</button></div>
+          <div><span class="pa-chip" data-en="Best-selling products">Produtos mais vendidos</span><span class="pa-chip" data-en="Chargeback risk">Risco de chargeback</span><span class="pa-chip" data-en="Customers about to churn">Clientes prestes a cancelar</span><span class="pa-chip" data-en="Sales forecast">Previsão de vendas</span></div>
+          <div class="pa-card"><h4>📁 vendas-2026.xlsx <span class="pa-badge" data-en="ready">pronto</span></h4><p data-en="12,480 rows · updated today">12.480 linhas · atualizado hoje</p></div>
+          <div class="pa-card"><h4 data-en="Beta plan">Plano Beta</h4><p data-en="37 of 100 questions this month">37 de 100 perguntas este mês</p><div class="pa-meter"><i style="width:37%"></i></div></div>
+          <div class="pa-spacer"></div>
+          <p class="pa-muted pa-center" data-en="🏠 Home&emsp;💬 Ask&emsp;📁 Files&emsp;⚙️ Account">🏠 Início&emsp;💬 Perguntar&emsp;📁 Arquivos&emsp;⚙️ Conta</p>
+        </div></div>
+        <p class="pa-cap"><b data-en="App (phone) — home">App (celular) — tela inicial</b><br><span data-en="Ask in plain language, no SQL.">Pergunte em linguagem natural, sem SQL.</span></p>
+      </div>
+      <div class="pa-slide">
+        <div class="pa-phone"><div class="pa-screen">
+          <p class="pa-muted" data-en="← Back">← Voltar</p>
+          <div class="pa-card" style="margin-top:14px"><p style="color:#e8eefc;font-size:.92rem" data-en="Which products sold the most last quarter?">Quais foram os produtos mais vendidos no último trimestre?</p></div>
+          <div class="pa-card"><h4 data-en="Answer">Resposta</h4><p data-en="Product A led with 1,284 units, followed by B (976) and C (731) — together, 58% of volume.">O Produto A liderou com 1.284 unidades, seguido de B (976) e C (731) — juntos, 58% do volume.</p>
+          <div class="pa-bars"><div><i style="height:84px"></i>A</div><div><i style="height:63px"></i>B</div><div><i style="height:47px"></i>C</div><div><i style="height:30px"></i><span data-en="Others">Outros</span></div></div>
+          <div class="pa-src"><b data-en="Source:">Fonte:</b> <span data-en="vendas-2026.xlsx · “orders” sheet · 3,991 rows analyzed">vendas-2026.xlsx · aba “pedidos” · 3.991 linhas analisadas</span></div>
+          <p class="pa-muted" style="margin-top:10px" data-en="Answer generated from your data · check the sources">Resposta gerada dos seus dados · confira as fontes</p></div>
+          <div class="pa-spacer"></div>
+          <div class="pa-ask"><span data-en="Ask something else…">Pergunte outra coisa…</span><button type="button">➤</button></div>
+        </div></div>
+        <p class="pa-cap"><b data-en="App — question with sources">App — pergunta com fontes</b><br><span data-en="Every answer shows where it came from.">Toda resposta mostra de onde veio.</span></p>
+      </div>
+      <div class="pa-slide">
+        <div class="pa-desk"><div class="pa-bar"><span class="pa-dot" style="background:#f87171"></span><span class="pa-dot" style="background:#fbbf24"></span><span class="pa-dot" style="background:#34d399"></span><span class="pa-url" data-en="Pergunta aí — PC app (on-premise)">Pergunta aí — aplicativo do PC (on-premise)</span></div>
+        <div class="pa-dbody" style="display:grid;place-items:center">
+          <div style="width:360px;max-width:92%">
+            <div class="pa-center"><div class="pa-logo"><span class="q">?</span>Pergunta <span class="pa-grad">aí</span></div>
+            <p class="pa-slogan" data-en="The intelligence of your data in your hands">Inteligência dos seus dados nas suas mãos</p></div>
+            <label data-en="User">Usuário</label><input value="vagner" readonly tabindex="-1">
+            <label data-en="Password">Senha</label><input type="password" value="••••••••••" readonly tabindex="-1">
+            <button class="pa-btn" type="button" data-en="Sign in">Entrar</button>
+            <p class="pa-muted pa-center" style="margin-top:14px" data-en="🔒 Your data stays on this computer. Nothing leaves your machine unless you send it.">🔒 Seus dados ficam neste computador. Nada sai da sua máquina sem você mandar.</p>
+          </div>
+        </div></div>
+        <p class="pa-cap"><b data-en="PC (on-premise) — sign in">PC (on-premise) — login</b><br><span data-en="Installed on the client's machine, data at home.">Instalado na máquina do cliente, dados em casa.</span></p>
+      </div>
+      <div class="pa-slide">
+        <div class="pa-desk"><div class="pa-bar"><span class="pa-dot" style="background:#f87171"></span><span class="pa-dot" style="background:#fbbf24"></span><span class="pa-dot" style="background:#34d399"></span><span class="pa-url" data-en="Pergunta aí — dashboard">Pergunta aí — painel</span></div>
+        <div class="pa-flex" style="background:#0b1220">
+          <div class="pa-side"><div class="pa-logo" style="font-size:19px"><span class="q" style="width:28px;height:28px;font-size:16px">?</span>Pergunta aí</div>
+            <nav class="pa-nav" style="margin-top:20px"><a class="on" href="#produto" data-en="🏠 Home">🏠 Início</a><a href="#produto" data-en="💬 Ask">💬 Perguntar</a><a href="#produto" data-en="📁 Files">📁 Arquivos</a><a href="#produto" data-en="🕘 History">🕘 Histórico</a><a href="#produto" data-en="💎 Plan">💎 Plano</a><a href="#produto" data-en="⚙️ Settings">⚙️ Configurações</a></nav>
+            <div class="pa-card"><h4 data-en="Beta plan">Plano Beta</h4><p data-en="37/100 questions">37/100 perguntas</p><div class="pa-meter"><i style="width:37%"></i></div></div>
+          </div>
+          <div class="pa-grow"><p class="pa-hello" data-en="What do you want to know today?">O que você quer saber hoje?</p>
+            <div class="pa-ask" style="margin-top:14px"><span data-en="E.g.: which customers risk churn this month?">Ex.: quais clientes têm risco de cancelar este mês?</span><button type="button" data-en="Ask">Perguntar</button></div>
+            <div class="pa-card"><h4 data-en="Latest answer">Última resposta</h4><p data-en="14 customers at high churn risk, totaling R$ 18.4k/month in recurring revenue.">14 clientes com risco alto de cancelamento, somando R$ 18,4 mil/mês em receita recorrente.</p>
+            <div class="pa-src"><b data-en="Source:">Fonte:</b> <span data-en="clientes.csv · 2,140 rows">clientes.csv · 2.140 linhas</span></div></div>
+            <div class="pa-card"><h4 data-en="Connected files">Arquivos conectados</h4>
+            <table><tr><th data-en="File">Arquivo</th><th data-en="Rows">Linhas</th><th>Status</th></tr>
+            <tr><td>vendas-2026.xlsx</td><td>12.480</td><td><span class="pa-badge" data-en="ready">pronto</span></td></tr>
+            <tr><td>clientes.csv</td><td>2.140</td><td><span class="pa-badge" data-en="ready">pronto</span></td></tr></table></div>
+          </div>
+        </div></div>
+        <p class="pa-cap"><b data-en="PC — home / dashboard">PC — tela inicial / painel</b><br><span data-en="Files, history and plan in one place.">Arquivos, histórico e plano em um só lugar.</span></p>
+      </div>
+      <div class="pa-slide">
+        <div class="pa-desk"><div class="pa-bar"><span class="pa-dot" style="background:#f87171"></span><span class="pa-dot" style="background:#fbbf24"></span><span class="pa-dot" style="background:#34d399"></span><span class="pa-url" data-en="Pergunta aí — files and plan">Pergunta aí — arquivos e plano</span></div>
+        <div class="pa-dbody">
+          <p class="pa-hello" data-en="Upload a file">Subir um arquivo</p>
+          <div class="pa-drop" style="margin-top:14px"><p style="font-size:30px;margin:0">⬆️</p><p><b style="color:#e8eefc" data-en="Drag your spreadsheet or document here">Arraste sua planilha ou documento aqui</b></p><p data-en="Excel, CSV or PDF · larger files on the PC, stored locally">Excel, CSV ou PDF · arquivos maiores no PC, guardados localmente</p></div>
+          <p class="pa-hello" style="margin-top:28px" data-en="Your plan">Seu plano</p>
+          <div class="pa-flex" style="gap:14px;margin-top:14px;flex-wrap:wrap">
+            <div class="pa-plan"><h4>Beta</h4><p class="pa-price" data-en="Free">Grátis</p><p class="pa-muted" data-en="100 questions/month · 3 files">100 perguntas/mês · 3 arquivos</p><button class="pa-btn ghost" type="button" data-en="Current plan">Plano atual</button></div>
+            <div class="pa-plan hot"><h4><span data-en="Personal">Pessoal</span> <span class="pa-badge" data-en="popular">popular</span></h4><p class="pa-price">R$ —<span style="font-size:14px;color:#93a4c4" data-en="/month">/mês</span></p><p class="pa-muted" data-en="More questions · larger files · full history">Perguntas ampliadas · arquivos maiores · histórico completo</p><button class="pa-btn" type="button" data-en="Subscribe">Assinar</button></div>
+            <div class="pa-plan"><h4 data-en="Company">Empresa</h4><p class="pa-price">R$ —<span style="font-size:14px;color:#93a4c4" data-en="/month">/mês</span></p><p class="pa-muted" data-en="Team and seats · PC + phone, one account">Equipe e assentos · PC + celular na mesma conta</p><button class="pa-btn ghost" type="button" data-en="Talk to us">Falar com a gente</button></div>
+          </div>
+          <p class="pa-muted" style="margin-top:12px" data-en="Final prices to be defined — no invented values.">Preços finais em definição — nenhum valor inventado.</p>
+        </div></div>
+        <p class="pa-cap"><b data-en="PC — upload and plan/limits">PC — upload e plano/limites</b><br><span data-en="More PCs or more access, on the paid plans.">Mais PCs ou mais acessos, nos planos pagos.</span></p>
+      </div>
+      <div class="pa-dots" id="paDots" role="tablist" aria-label="Telas do Pergunta aí"></div>
     </div>
   </div>
   <div class="grid">
@@ -561,72 +702,38 @@ window.__translateAll=translateAll;
 
 <script>
 (function(){
-  var STR={
-    pt:[
-      {q:"Quais produtos mais venderam no último trimestre?",
-       a:"O Produto A liderou as vendas do trimestre, seguido de B e C. (valores de exemplo)",
-       bars:[["Produto A",92,"92"],["Produto B",64,"64"],["Produto C",41,"41"]]},
-      {q:"Quais sinais indicam maior risco de chargeback?",
-       a:"Transações noturnas e de alto valor concentram o risco — vale revisar essas primeiro. (valores de exemplo)",
-       bars:[["Noturno",78,"78"],["Alto valor",66,"66"],["Muitas tentativas",54,"54"]]},
-      {q:"Quais clientes têm maior risco de cancelar?",
-       a:"O segmento sem uso há 30 dias lidera o risco de cancelamento. (valores de exemplo)",
-       bars:[["Sem uso 30d",81,"81"],["Plano básico",57,"57"],["Novo cliente",33,"33"]]},
-      {q:"Qual a previsão de vendas para os próximos meses?",
-       a:"A tendência é de crescimento, com pico no terceiro mês. (valores de exemplo)",
-       bars:[["Mês 1",58,"58"],["Mês 2",71,"71"],["Mês 3",86,"86"]]}
-    ],
-    en:[
-      {q:"Which products sold the most last quarter?",
-       a:"Product A led sales this quarter, followed by B and C. (sample values)",
-       bars:[["Product A",92,"92"],["Product B",64,"64"],["Product C",41,"41"]]},
-      {q:"Which signals indicate higher chargeback risk?",
-       a:"Night-time, high-value transactions concentrate the risk — review those first. (sample values)",
-       bars:[["Night-time",78,"78"],["High value",66,"66"],["Many attempts",54,"54"]]},
-      {q:"Which customers are most likely to churn?",
-       a:"The segment inactive for 30 days leads churn risk. (sample values)",
-       bars:[["Inactive 30d",81,"81"],["Basic plan",57,"57"],["New customer",33,"33"]]},
-      {q:"What is the sales forecast for the next months?",
-       a:"The trend points up, peaking in the third month. (sample values)",
-       bars:[["Month 1",58,"58"],["Month 2",71,"71"],["Month 3",86,"86"]]}
-    ]
-  };
-  var qEl=document.getElementById('demoQuestion'),aEl=document.getElementById('demoAnswer'),
-      tEl=document.getElementById('demoAnswerText'),bEl=document.getElementById('demoBars'),
-      timer=null,inView=true,idx=0;
-  if(!qEl||!aEl)return;
+  var stage=document.getElementById('paStage'); if(!stage)return;
+  var slides=stage.querySelectorAll('.pa-slide'), dotsBox=document.getElementById('paDots');
+  var idx=0,timer=null,inView=true,hover=false;
   var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function lang(){return document.documentElement.lang==='en'?'en':'pt';}
-  function run(){
-    if(!inView&&!reduced)return;
-    var d=STR[lang()][idx%STR[lang()].length];clearTimeout(timer);
-    aEl.classList.remove('show');bEl.innerHTML='';tEl.textContent='';
-    function showAnswer(){
-      tEl.textContent=d.a;
-      d.bars.forEach(function(b){
-        var row=document.createElement('div');row.className='demo-bar';
-        row.innerHTML='<span></span><span class="track"><span class="fill" style="display:block"></span></span><b></b>';
-        row.children[0].textContent=b[0];row.children[2].textContent=b[2];
-        bEl.appendChild(row);
-        requestAnimationFrame(function(){requestAnimationFrame(function(){row.querySelector('.fill').style.width=b[1]+'%';});});
-      });
-      aEl.classList.add('show');
-      if(!reduced)timer=setTimeout(function(){idx=(idx+1)%STR[lang()].length;run();},5000);
-    }
-    if(reduced){qEl.textContent=d.q;showAnswer();return;}
-    qEl.textContent='';var i=0;
-    (function type(){qEl.textContent=d.q.slice(0,++i);
-      if(i<d.q.length)timer=setTimeout(type,38);else timer=setTimeout(showAnswer,450);})();
+  slides.forEach(function(_,i){
+    var b=document.createElement('button');b.type='button';
+    b.setAttribute('aria-label','Tela '+(i+1)+' de '+slides.length);
+    b.onclick=function(){show(i);restart();};
+    dotsBox.appendChild(b);
+  });
+  var dots=dotsBox.querySelectorAll('button');
+  function show(i){
+    idx=(i+slides.length)%slides.length;
+    slides.forEach(function(el,j){el.classList.toggle('on',j===idx);});
+    dots.forEach(function(el,j){el.classList.toggle('on',j===idx);});
   }
-  var lt=document.getElementById('langToggle');
-  if(lt)lt.addEventListener('click',function(){setTimeout(run,60);});
+  function restart(){
+    clearTimeout(timer);
+    if(reduced||!inView||hover)return;
+    timer=setTimeout(function(){show(idx+1);restart();},3800);
+  }
+  stage.addEventListener('mouseenter',function(){hover=true;clearTimeout(timer);});
+  stage.addEventListener('mouseleave',function(){hover=false;restart();});
+  show(0);
   if('IntersectionObserver' in window&&!reduced){
     inView=false;
     var io=new IntersectionObserver(function(es){es.forEach(function(e){
-      if(e.isIntersecting){if(!inView){inView=true;run();}}
-      else{inView=false;clearTimeout(timer);}});},{threshold:.35});
+      inView=e.isIntersecting;
+      if(inView)restart();else clearTimeout(timer);
+    });},{threshold:.3});
     io.observe(document.getElementById('demoProduto'));
-  }else{run();}
+  }else{restart();}
 })();
 </script>
 </body>
