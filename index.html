@@ -224,6 +224,31 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   .li-card p{margin:0 0 12px;color:var(--muted);font-size:.92rem;line-height:1.55}
   .li-embed{width:100%;max-width:504px;height:560px;border:0;border-radius:12px;background:#fff;display:block;margin:0 auto}
   .li-fallback{margin-top:10px;font-size:.9rem;text-align:center}
+
+  /* Auditoria de layout 2026-12-19: nav sem quebra/overflow, âncoras e foco */
+  nav .wrap{max-width:1280px;gap:14px}
+  .logo{white-space:nowrap;flex:none}
+  .navlinks{gap:16px;white-space:nowrap}
+  .social-top{gap:6px;flex:none}
+  .social-top a{padding:5px 8px;white-space:nowrap}
+  .controls{flex:none}
+  section{scroll-margin-top:80px}
+  .metric b{white-space:nowrap}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(min(258px,100%),1fr))}
+  .stats{grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr))}
+  .li-grid{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .pa-dots{gap:2px}
+  .pa-dots button{width:24px;height:24px;background:transparent;position:relative;flex:none}
+  .pa-dots button::before{content:"";position:absolute;inset:8px 7px;border-radius:99px;background:#2a3d66}
+  .pa-dots button.on{width:40px;background:transparent}
+  .pa-dots button.on::before{inset:8px 2px;background:linear-gradient(92deg,#2dd4bf,#38bdf8)}
+  @media(max-width:1240px){.social-top{display:none}}
+  @media(max-width:860px){.navlinks{display:none}}
+  @media(max-width:640px){.wrap{padding:0 16px}.hero{padding:118px 0 64px}section{padding:48px 0 8px}}
+  @media(max-width:520px){.visits>span:first-child{display:none}.logo{font-size:.98rem}.controls{gap:6px}.controls button{padding:6px 10px}.visits{padding:4px 8px}}
+  @media(hover:none){.card:hover,.server>*:hover{transform:none}}
+  @media(prefers-reduced-motion:reduce){.card:hover,.server>*:hover{transform:none}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -242,7 +267,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
   <div class="controls">
     <button id="langToggle" type="button">EN</button>
     <button id="themeToggle" type="button" aria-label="Modo escuro">🌙</button>
-    <span class="visits" title="Visitas"><span data-en="Visits">Visitas</span><span class="count" id="visitCount" aria-live="polite">…</span></span>
+    <span class="visits" title="Visitas" aria-label="Visitas"><span data-en="Visits">Visitas</span><span class="count" id="visitCount" aria-live="polite">…</span></span>
   </div>
 </div></nav>
 
@@ -431,7 +456,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
         </div></div>
         <p class="pa-cap"><b data-en="PC — upload and plan/limits">PC — upload e plano/limites</b><br><span data-en="More PCs or more access, on the paid plans.">Mais PCs ou mais acessos, nos planos pagos.</span></p>
       </div>
-      <div class="pa-dots" id="paDots" role="tablist" aria-label="Telas do Pergunta aí"></div>
+      <div class="pa-dots" id="paDots" role="group" aria-label="Telas do Pergunta aí"></div>
     </div>
   </div>
   <div class="grid">
@@ -551,18 +576,18 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
     <article class="li-card">
       <h3 data-en="The live server box on this site">A caixa viva do servidor neste site</h3>
       <p data-en="The Moto G7 lab server showing its real status here on the portfolio — built, monitored and published.">O servidor de laboratório Moto G7 mostrando o status real aqui no portfólio — construído, monitorado e publicado.</p>
-      <iframe class="li-embed" src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7535331998731673601" loading="lazy" allowfullscreen title="LinkedIn post"></iframe>
+      <iframe class="li-embed" src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7535331998731673601" loading="lazy" allowfullscreen title="Post no LinkedIn: a caixa viva do servidor neste site"></iframe>
       <p class="li-fallback"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535331998731673601/" target="_blank" rel="noopener" data-en="Open this post on LinkedIn">Abrir este post no LinkedIn</a></p>
     </article>
     <article class="li-card">
       <h3 data-en="Portfolio launch">Lançamento do portfólio</h3>
       <p data-en="The launch of this portfolio: projects, certifications and the product under construction, all in one place.">O lançamento deste portfólio: projetos, certificações e o produto em construção, tudo em um só lugar.</p>
-      <iframe class="li-embed" src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7535245838122455040" loading="lazy" allowfullscreen title="LinkedIn post"></iframe>
+      <iframe class="li-embed" src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7535245838122455040" loading="lazy" allowfullscreen title="Post no LinkedIn: lançamento do portfólio"></iframe>
       <p class="li-fallback"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535245838122455040/" target="_blank" rel="noopener" data-en="Open this post on LinkedIn">Abrir este post no LinkedIn</a></p>
     </article>
   </div>
   <p style="margin-top:18px"><a class="btn" href="https://www.linkedin.com/in/vagnerferreiradata/" target="_blank" rel="noopener" data-en="See my full activity on LinkedIn">Ver minha atividade completa no LinkedIn</a></p>
-</section
+</section>
 
 <section id="sobre" class="reveal">
   <h2 data-en="About">Sobre</h2>
@@ -584,7 +609,6 @@ html[data-theme="dark"]{color-scheme:dark;--bg:#0b1020;--text:#e8eefc;--muted:#a
     </div>
   </div>
 </section>
->
 </main>
 
 <footer><div class="wrap">
@@ -665,7 +689,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 <script>
 (function(){
   var root=document.documentElement;
-  function applyTheme(t){root.setAttribute('data-theme',t);localStorage.setItem('theme',t);document.getElementById('themeToggle').textContent=t==='dark'?'☀️':'🌙';}
+  function applyTheme(t){root.setAttribute('data-theme',t);localStorage.setItem('theme',t);var tb=document.getElementById('themeToggle');tb.textContent=t==='dark'?'☀️':'🌙';tb.setAttribute('aria-label',window.__lastLang==='en'?(t==='dark'?'Switch to light mode':'Switch to dark mode'):(t==='dark'?'Mudar para modo claro':'Mudar para modo escuro'));}
   applyTheme(localStorage.getItem('theme')||'dark');
   document.getElementById('themeToggle').onclick=function(){applyTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');};
   var lang=localStorage.getItem('lang')||'pt';
@@ -688,7 +712,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   document.querySelectorAll('[placeholder]').forEach(function(el){var ph=el.getAttribute('placeholder');if(ph==='Seu nome'||ph==='Your name')el.setAttribute('placeholder',l==='en'?'Your name':'Seu nome');else if(ph==='Seu e-mail'||ph==='Your email')el.setAttribute('placeholder',l==='en'?'Your email':'Seu e-mail');});
   document.querySelectorAll('img[alt]').forEach(function(el){var al=el.getAttribute('alt');if(dict[al])el.setAttribute('alt',l==='en'?dict[al]:(el._altPt||al));else if(l==='pt'&&el._altPt)el.setAttribute('alt',el._altPt);if(l==='en'&&dict[al])el._altPt=al;});
   document.querySelectorAll('[aria-label]').forEach(function(el){var al=el.getAttribute('aria-label');if(dict[al]){if(l==='en'){el._ariaPt=al;el.setAttribute('aria-label',dict[al]);}else if(el._ariaPt)el.setAttribute('aria-label',el._ariaPt);}});
-  var tb=document.getElementById('themeToggle');if(tb)tb.setAttribute('aria-label',l==='en'?'Dark mode':'Modo escuro');
+  var tb=document.getElementById('themeToggle');if(tb)tb.setAttribute('aria-label',l==='en'?(root.getAttribute('data-theme')==='dark'?'Switch to light mode':'Switch to dark mode'):(root.getAttribute('data-theme')==='dark'?'Mudar para modo claro':'Mudar para modo escuro'));
   window.__lastLang=l;
 }
 window.__translateAll=translateAll;
@@ -712,6 +736,7 @@ window.__translateAll=translateAll;
 <script>
 (function(){
   var stage=document.getElementById('paStage'); if(!stage)return;
+  stage.querySelectorAll('button,input').forEach(function(el){el.tabIndex=-1;});
   var slides=stage.querySelectorAll('.pa-slide'), dotsBox=document.getElementById('paDots');
   var idx=0,timer=null,inView=true,hover=false;
   var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
