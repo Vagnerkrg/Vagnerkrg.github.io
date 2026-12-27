@@ -1,14 +1,9 @@
 {
   "api_lab": "ok",
-  "checked_at": "2026-12-27T05:04:46-03:00",
-  "cpu_pct": 1.6,
+  "checked_at": "2026-12-27T06:56:28-03:00",
+  "cpu_pct": 1.0,
   "health_label": "Saudável",
   "history": [
-    {
-      "cpu": 0.9,
-      "mem": 53.8,
-      "t": "2026-12-26T12:34:57-03:00"
-    },
     {
       "cpu": 1.0,
       "mem": 58.1,
@@ -153,14 +148,19 @@
       "cpu": 1.6,
       "mem": 52.9,
       "t": "2026-12-27T05:04:46-03:00"
+    },
+    {
+      "cpu": 1.0,
+      "mem": 55.0,
+      "t": "2026-12-27T06:56:28-03:00"
     }
   ],
   "llm": "ok",
-  "load1": 4.52,
-  "mem_pct": 52.9,
+  "load1": 4.72,
+  "mem_pct": 55.0,
   "mem_total_gb": 3.7,
-  "mem_used_gb": 1.9,
+  "mem_used_gb": 2.0,
   "status": "online",
-  "uptime_label": "8d 8h",
+  "uptime_label": "8d 10h",
   "watchdog": "ativo"
 }
