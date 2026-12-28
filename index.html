@@ -734,5 +734,28 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   }else{restart();}
 })();
 </script>
-<script>document.querySelectorAll('#projetos .card .visual img,#mais-projetos .card .visual img').forEach(function(img,i){var repos=['pergunta-ai','llm-data-intelligence-system','time-series-intelligence-forecasting','deep-learning-intelligence-system','spark-real-estate-ml-pipeline','data-science-electric-vehicles-analysis','cloudwalk-risk-analyst-case','agente-ia-atendimento-vagnerkrg','Vagnerkrg.github.io'];if(repos[i]){img.src='https://opengraph.githubassets.com/1/Vagnerkrg/'+repos[i];img.alt='Prévia atual do repositório '+repos[i];img.style.width='150%';img.style.maxWidth='none';img.style.height='100%';img.style.objectFit='cover';img.style.objectPosition='left center';}});</script></body>
+<script>document.querySelectorAll('#projetos .card .visual img,#mais-projetos .card .visual img').forEach(function(img,i){var repos=['pergunta-ai','llm-data-intelligence-system','time-series-intelligence-forecasting','deep-learning-intelligence-system','spark-real-estate-ml-pipeline','data-science-electric-vehicles-analysis','cloudwalk-risk-analyst-case','agente-ia-atendimento-vagnerkrg','Vagnerkrg.github.io'];if(repos[i]){img.src='https://opengraph.githubassets.com/1/Vagnerkrg/'+repos[i];img.alt='Prévia atual do repositório '+repos[i];img.style.width='150%';img.style.maxWidth='none';img.style.height='100%';img.style.objectFit='cover';img.style.objectPosition='left center';}});</script><script>
+(function(){
+  var el=document.getElementById('visitCount'); if(!el)return;
+  var base='https://abacus.jasoncameron.dev';
+  var path='/vagner.is-a.dev/visitas';
+  var counted=false;
+  try{counted=sessionStorage.getItem('vf-visit-counted')==='1';}catch(e){}
+  fetch(base+(counted?'/get':'/hit')+path,{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(d){
+      var v=(d&&(typeof d.value==='number'?d.value:d.count));
+      if(typeof v!=='number')throw new Error('sem valor');
+      try{sessionStorage.setItem('vf-visit-counted','1');}catch(e){}
+      el.textContent=v.toLocaleString(document.documentElement.lang==='en'?'en-US':'pt-BR');
+    })
+    .catch(function(){
+      fetch(base+'/get'+path,{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+        var v=(d&&(typeof d.value==='number'?d.value:d.count));
+        el.textContent=(typeof v==='number')?v.toLocaleString('pt-BR'):'—';
+      }).catch(function(){el.textContent='—';});
+    });
+})();
+</script>
+</body>
 </html>
